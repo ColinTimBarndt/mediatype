@@ -144,11 +144,11 @@ impl<'a> MediaType<'a> {
 }
 
 impl ReadParams for MediaType<'_> {
-    fn params(&self) -> Params {
+    fn params<'a>(&'a self) -> Params<'a> {
         Params::from_slice(&self.params)
     }
 
-    fn get_param(&self, name: Name) -> Option<Value> {
+    fn get_param<'a>(&'a self, name: Name) -> Option<Value<'a>> {
         self.params
             .iter()
             .rev()
