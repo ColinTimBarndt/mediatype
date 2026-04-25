@@ -28,3 +28,5 @@ US-ASCII
 UTF-8
 UTF-16
 yes
+io.prometheus.client.MetricFamily
+delimited

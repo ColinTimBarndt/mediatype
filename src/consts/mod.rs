@@ -5,6 +5,7 @@
 /// - <https://developer.mozilla.org/en-US/docs/Glossary/Quality_values>
 /// - <https://datatracker.ietf.org/doc/html/rfc3676>
 /// - <https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/MIME_types/Common_types>
+/// - <https://prometheus.io/docs/instrumenting/exposition_formats/#prometheus-protobuf-format>
 pub mod names {
     include!(concat!(env!("OUT_DIR"), "/names.rs"));
 }
@@ -12,6 +13,7 @@ pub mod names {
 /// # Sources
 /// - <https://www.iana.org/assignments/character-sets/character-sets.xhtml>
 /// - <https://datatracker.ietf.org/doc/html/rfc3676>
+/// - <https://prometheus.io/docs/instrumenting/exposition_formats/#prometheus-protobuf-format>
 pub mod values {
     include!(concat!(env!("OUT_DIR"), "/values.rs"));
 }

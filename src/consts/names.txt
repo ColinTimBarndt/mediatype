@@ -179,6 +179,7 @@ emf
 emma
 emotionml
 encaprtp
+encoding
 encrypted
 enriched
 epp
@@ -487,6 +488,7 @@ pointer
 postscript
 ppsp-tracker
 problem
+proto
 provenance
 provenance-notation
 prs.alvestrand.titrax-sheet
@@ -1082,6 +1084,7 @@ vnd.gml
 vnd.gmx
 vnd.google-earth.kml
 vnd.google-earth.kmz
+vnd.google.protobuf
 vnd.gov.sk.e-form
 vnd.gov.sk.xmldatacontainer
 vnd.grafeq
